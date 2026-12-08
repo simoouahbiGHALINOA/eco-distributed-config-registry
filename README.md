@@ -1,5 +1,7 @@
-# Kamila de fatima santos oliveira
+# ECO-SYS Distributed Config Registry
 
-![ Kamila de fatima santos oliveira ](https://github.com/Kamilahsantos.png?size=200)
+**Domain:** Cloud and system architecture
 
-GitHub profile: https://github.com/Kamilahsantos
+**Project concept:** Define modular service boundaries, API contracts, event flows, observability, and deployment patterns.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
