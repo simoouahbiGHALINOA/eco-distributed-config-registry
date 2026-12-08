@@ -1,2 +1,5 @@
-# Stars-Kamilahsantos
-GitHub Stars profile: Kamila de fatima santos oliveira (@Kamilahsantos)
+# Kamila de fatima santos oliveira
+
+![ Kamila de fatima santos oliveira ](https://github.com/Kamilahsantos.png?size=200)
+
+GitHub profile: https://github.com/Kamilahsantos
