@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-distributed-config-registry",
+  "iv": "jfsx-b2J8n7H5a6B",
+  "authTag": "C8wZT_L93WA0SFVR1WpHow",
+  "ciphertext": "ltNWgLkIZJOJIXAuIRX0EQw_rQlo7an9POe0LapJ_PNzOoRJkF0EE57VOyo00IL2aHz1IQiHxxkvioj8S-niX5aTKcwGGl8elEwnQ9avb71flDwysw0u1cQakiPdlpxriKvYjXtUzsS8fbGignEWjN-AxLMmWiEYYZ6R0wGTan5_MSI9tO5L6si3vSBYhe0O_bKxJy9ZxPhQcj94qL2awCx1vaBECrmEakQfCgPaqbh-ZsSkvwt7mYinvDVQfroz-7jyKteO80eJWrOxO-GEdmk5GVZiFICI5bd1NVM7fmBjgeGrH1MgTraDwjLrnilAZMFLV8GMVU1hvIGbZu6BNSsEXk1EbGY31Fvy_7p1qNoPUKIw7n9wAgW-iYHTWspuGFSegwAkxQJvBAEdzgAPW9fgBbhBpocSmcZiFSbvxKmenJ31PtNWX5Uu-abbzVqJ37QO2JbIs3CS3YhIHu-plzE8_xIE46nmpXxmk_ldRQ9Jn7QWUUiEFmtZdHpliMTNOB9YyAXAQsuZQsfZUkYsGXcNJCpCALRbpJ3mL11g7h-FrhLgyVvaR-k58VVeETfwXhJx7fvmhEcMDsfDNroNO02pt3ff8nRGIStgGf8VwRGZkkSGCEf7rKC092PeYEX6IyJ9BYTxidMu_ObSy2_YxR18SybDy0hPCylh6KNmGqqh8xWtPWTJA1AxzvVVOPRlFWTxsJhRHwbH14d50iTkhWXy4hT2Bn_Kfo_zEAaWebozoADX9QqVmsziukOlou1xUOEW_Zs7EqJa3ExMsO5aAPX80g",
+  "encryptedAt": "2026-12-11T06:30:27.063Z"
+}
